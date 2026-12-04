@@ -98,10 +98,7 @@ const bottomnav = document.getElementById("bottomnav");
 const form = document.getElementById("authform");
 const errorBox = document.getElementById("autherror");
 const submit = document.getElementById("auth-submit");
-let currentUser = null;
-let currentProfile = null;
-let syncing = false;
-let syncQueue = Promise.resolve();
+// Reutiliza as variáveis compartilhadas com o script principal.
 app.style.display = "none";
 bottomnav.style.display = "none";
 
