@@ -168,10 +168,10 @@ As alterações no código foram feitas diretamente no GitHub. Não foi utilizad
 
 ## 10. Publicação
 
-- **Aplicação atualmente publicada:** https://sunmilyoliveira.github.io/rotina-lab/
 - **Repositório independente:** https://github.com/sunmilyoliveira/Rotina-Lab
+- **URL planejada para a aplicação após ativar o GitHub Pages:** https://sunmilyoliveira.github.io/Rotina-Lab/
 
-O código-fonte e a documentação deste projeto estão neste repositório independente. A URL da aplicação acima continua hospedada no GitHub Pages do portfólio até que a publicação do novo repositório seja configurada.
+O código-fonte e a documentação deste projeto estão neste repositório independente. A publicação pelo GitHub Pages ainda precisa ser ativada nas configurações do repositório.
 
 ## 11. Validação e estado atual
 
